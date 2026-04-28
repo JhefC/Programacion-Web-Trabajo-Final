@@ -1,0 +1,52 @@
+/* Centrar y dar tamaño a la tarjeta */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.product-card {
+    width: 300px; /* Tamaño estándar de tarjeta de retail */
+    font-family: Arial, sans-serif;
+    border: 1px solid #eee;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.product-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 3 / 4; 
+  background-color: #e7e36c; /* Color de fondo por si la imagen tarda en cargar */
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.img-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.product-card:hover .img-hover {
+  opacity: 1;
+}
+
+.product-info h3 {
+    font-size: 1.1rem;
+    margin: 10px 0 5px;
+}
+
+.product-card {
+    transition: box-shadow 0.3s;
+}
+.product-card:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
